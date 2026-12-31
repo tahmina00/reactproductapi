@@ -15,6 +15,6 @@ export const router = createBrowserRouter([
       { path: "product", Component: Product },
     ],
   },
-]);
+], { basename: "/reactproductapi" });
 
 export default router;
